@@ -96,7 +96,7 @@ export default function About() {
   );
 
   return (
-    <section id="about" ref={root} className="relative px-4 py-32 md:px-10 md:py-40">
+    <section id="about" ref={root} className="relative overflow-x-clip px-4 py-32 md:px-10 md:py-40">
       <div className="about-bg absolute inset-0 bg-yellow" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-16 md:grid-cols-[0.8fr_1.2fr]">
@@ -112,7 +112,7 @@ export default function About() {
 
         <div>
           <p className="brut-sm mb-6 inline-block rounded-full bg-white px-4 py-1 font-display text-sm font-semibold">About me</p>
-          <h2 className="mb-8 font-display text-5xl leading-[0.95] font-extrabold tracking-tight md:text-7xl">
+          <h2 className="mb-8 font-display text-4xl leading-[0.95] sm:text-5xl font-extrabold tracking-tight md:text-7xl">
             Backend for <Scribble>lead management.</Scribble>
           </h2>
           <div className="space-y-5 text-lg leading-relaxed md:text-xl">
