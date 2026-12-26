@@ -64,7 +64,7 @@ function Buddy() {
 
   return (
     <motion.div
-      className="relative inline-block w-[clamp(5rem,14vw,12rem)] align-middle"
+      className="relative inline-block w-[clamp(4rem,14vw,12rem)] align-middle"
       initial={{ scale: 0, rotate: -180 }}
       animate={{ scale: 1, rotate: 0 }}
       transition={{ type: "spring", stiffness: 180, damping: 12, delay: 0.9 }}
@@ -142,7 +142,7 @@ export default function Hero() {
           initial={{ scale: 0, rotate: s.rotate - 60 }}
           animate={{ scale: 1, rotate: s.rotate }}
           transition={{ type: "spring", stiffness: 260, damping: 12, delay: 1.3 + i * 0.12 }}
-          className={`brut-sm absolute z-10 cursor-grab touch-none rounded-2xl px-4 py-2 font-display text-base font-bold select-none active:cursor-grabbing md:text-xl ${s.className}`}
+          className={`brut-sm absolute z-10 cursor-grab touch-none rounded-2xl px-3 py-1.5 font-display text-sm font-bold select-none sm:px-4 sm:py-2 sm:text-base active:cursor-grabbing md:text-xl ${s.className}`}
         >
           {s.label}
         </motion.div>
@@ -157,7 +157,7 @@ export default function Hero() {
         👋 Hey there, I&apos;m
       </motion.p>
 
-      <h1 className="text-center font-display text-[clamp(3.5rem,15vw,14rem)] leading-[0.85] font-extrabold tracking-[-0.04em]">
+      <h1 className="text-center font-display text-[clamp(3rem,15vw,14rem)] leading-[0.85] font-extrabold tracking-[-0.04em]">
         <span className="sr-only">Ayush Rawat</span>
         <span aria-hidden className="block">
           <Letters text="Ayush" />

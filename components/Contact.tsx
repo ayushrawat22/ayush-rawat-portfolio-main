@@ -71,7 +71,7 @@ export default function Contact() {
     <section id="contact" className="relative overflow-hidden bg-blue px-4 pt-32 md:px-10 md:pt-40">
       <div className="mx-auto max-w-6xl text-center">
         <p className="brut-sm mb-8 inline-block rounded-full bg-white px-4 py-1 font-display text-sm font-semibold">Contact</p>
-        <h2 className="font-display text-[clamp(3rem,10vw,9rem)] leading-[0.9] font-extrabold tracking-tight text-white [-webkit-text-stroke:3px_var(--ink)]">
+        <h2 className="font-display text-[clamp(2.5rem,10vw,9rem)] leading-[0.9] font-extrabold tracking-tight text-white [-webkit-text-stroke:3px_var(--ink)]">
           <JumpyLine text="Let's make" />
           <JumpyLine text="something fun!" className="text-yellow" />
         </h2>
@@ -83,7 +83,7 @@ export default function Contact() {
           <Magnetic strength={0.4}>
             <button
               onClick={celebrate}
-              className="brut press relative rounded-full bg-yellow px-10 py-5 font-display text-2xl font-extrabold md:text-3xl"
+              className="brut press relative rounded-full bg-yellow px-6 py-4 font-display text-xl font-extrabold sm:px-10 sm:py-5 sm:text-2xl md:text-3xl"
             >
               {copied ? "Copied! 🎉" : "Copy my email 📋"}
             </button>
@@ -102,7 +102,7 @@ export default function Contact() {
           </div>
         </div>
         <p className="mt-6">
-          <a href={`mailto:${email}`} className="font-semibold text-white underline decoration-2 underline-offset-4 hover:text-yellow">
+          <a href={`mailto:${email}`} className="font-semibold break-all text-white underline decoration-2 underline-offset-4 hover:text-yellow">
             or email {email} ↗
           </a>
         </p>
@@ -114,7 +114,7 @@ export default function Contact() {
               href={s.url}
               target="_blank"
               rel="noopener noreferrer"
-              className={`brut press rounded-2xl px-6 py-3 font-display text-xl font-bold ${s.className}`}
+              className={`brut press rounded-2xl px-5 py-2.5 font-display text-lg font-bold sm:px-6 sm:py-3 sm:text-xl ${s.className}`}
             >
               {s.name} ↗
             </a>

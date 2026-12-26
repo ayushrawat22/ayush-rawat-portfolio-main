@@ -99,7 +99,7 @@ export default function About() {
     <section id="about" ref={root} className="relative overflow-x-clip px-4 py-32 md:px-10 md:py-40">
       <div className="about-bg absolute inset-0 bg-yellow" />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-16 md:grid-cols-[0.8fr_1.2fr]">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-16 lg:grid-cols-[0.8fr_1.2fr]">
         <div className="photo relative mx-auto w-full max-w-sm rotate-[-4deg]">
           <span className="absolute -top-4 left-1/2 z-10 h-8 w-28 -translate-x-1/2 rotate-3 bg-white/70 border-2 border-ink/20" aria-hidden />
           <div className="brut rounded-3xl bg-white p-3 pb-14 transition-transform duration-300 hover:rotate-6 hover:scale-105">
@@ -112,7 +112,7 @@ export default function About() {
 
         <div>
           <p className="brut-sm mb-6 inline-block rounded-full bg-white px-4 py-1 font-display text-sm font-semibold">About me</p>
-          <h2 className="mb-8 font-display text-4xl leading-[0.95] sm:text-5xl font-extrabold tracking-tight md:text-7xl">
+          <h2 className="mb-8 font-display text-[clamp(1.75rem,9vw,3rem)] leading-[0.95] md:text-7xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight md:text-7xl">
             Backend for <Scribble>lead management.</Scribble>
           </h2>
           <div className="space-y-5 text-lg leading-relaxed md:text-xl">
@@ -148,7 +148,7 @@ export default function About() {
             <span
               key={s.name}
               style={{ rotate: `${(i % 3) * 3 - 3}deg` }}
-              className={`skill brut-sm rounded-2xl px-5 py-3 font-display text-xl font-bold transition-transform hover:-translate-y-2 md:text-2xl ${s.color}`}
+              className={`skill brut-sm rounded-2xl px-4 py-2 font-display text-lg font-bold transition-transform hover:-translate-y-2 sm:px-5 sm:py-3 sm:text-xl md:text-2xl ${s.color}`}
             >
               {s.name}
             </span>

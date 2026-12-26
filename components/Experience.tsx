@@ -152,7 +152,7 @@ export default function Experience() {
     <section id="experience" ref={root} className="relative overflow-hidden border-y-[3px] border-ink bg-mint px-4 py-32 md:px-10 md:py-40">
       <div className="mx-auto mb-24 max-w-6xl text-center">
         <p className="brut-sm mb-6 inline-block rounded-full bg-white px-4 py-1 font-display text-sm font-semibold">The road so far</p>
-        <h2 className="font-display text-6xl leading-[0.9] font-extrabold tracking-tight md:text-8xl">Education &amp; Experience</h2>
+        <h2 className="font-display text-[clamp(2.25rem,11vw,3.75rem)] leading-[0.9] font-extrabold tracking-tight md:text-8xl">Education &amp; Experience</h2>
       </div>
 
       <div className="road relative mx-auto flex max-w-5xl flex-col gap-20 pb-24 pl-12 md:gap-28 md:pl-0">

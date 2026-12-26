@@ -26,6 +26,16 @@
 
 html {
   background: var(--cream);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Stacking cards need room: only stick on wide AND tall viewports, not landscape phones */
+@media (min-width: 768px) and (min-height: 680px) {
+  .stack-card { position: sticky; }
 }
 
 body {

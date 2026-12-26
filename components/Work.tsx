@@ -135,16 +135,16 @@ export default function Work() {
     <section id="work" ref={root} className="px-4 py-32 md:px-10 md:py-40">
       <div className="mx-auto mb-20 max-w-6xl text-center">
         <p className="brut-sm mb-6 inline-block rounded-full bg-white px-4 py-1 font-display text-sm font-semibold">Client platforms</p>
-        <h2 className="font-display text-6xl leading-[0.9] font-extrabold tracking-tight md:text-8xl">
+        <h2 className="font-display text-[clamp(2.5rem,13vw,3.75rem)] leading-[0.9] font-extrabold tracking-tight md:text-8xl">
           What I&apos;ve <span className="text-pink [-webkit-text-stroke:3px_var(--ink)]">shipped</span> 🛠
         </h2>
       </div>
 
       <div className="mx-auto max-w-6xl">
         {projects.map((p, i) => (
-          <div key={p.title} className="card-wrap mb-[8vh] md:sticky md:mb-[12vh] origin-top last:mb-0" style={{ top: `calc(5.5rem + ${i * 14}px)` }}>
+          <div key={p.title} className="card-wrap stack-card mb-[8vh] md:mb-[12vh] origin-top last:mb-0" style={{ top: `calc(5.5rem + ${i * 14}px)` }}>
             <article
-              className={`card brut grid gap-8 rounded-[2rem] p-6 md:min-h-[72vh] md:grid-cols-2 md:p-10 ${p.color}`}
+              className={`card brut grid gap-8 rounded-[2rem] p-4 sm:p-6 md:min-h-[72vh] md:grid-cols-2 md:p-10 ${p.color}`}
             >
               <div className="flex flex-col">
                 <div className="mb-6 flex items-center gap-3">
@@ -153,7 +153,7 @@ export default function Work() {
                   </span>
                   <span className="brut-sm rounded-full bg-white px-3 py-1 text-sm font-semibold">{p.category}</span>
                 </div>
-                <h3 className="mb-4 font-display text-5xl leading-[0.9] font-extrabold tracking-tight md:text-7xl">{p.title}</h3>
+                <h3 className="mb-4 font-display text-[clamp(1.75rem,9vw,3rem)] leading-[0.9] font-extrabold tracking-tight break-words md:text-5xl lg:text-6xl xl:text-7xl">{p.title}</h3>
                 <p className="mb-6 text-lg leading-relaxed">{p.description}</p>
                 <ul className="mb-6 space-y-2">
                   {p.impact.map((item) => (

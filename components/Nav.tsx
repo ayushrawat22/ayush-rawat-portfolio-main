@@ -31,13 +31,13 @@ export default function Nav() {
       initial={{ y: -100, x: "-50%" }}
       animate={{ y: 0, x: "-50%" }}
       transition={{ type: "spring", stiffness: 200, damping: 18, delay: 1.2 }}
-      className="brut-sm fixed top-4 left-1/2 z-50 flex items-center gap-1 rounded-full bg-white p-1.5"
+      className="brut-sm no-scrollbar fixed top-4 left-1/2 z-50 flex max-w-[calc(100vw-1rem)] items-center gap-0.5 overflow-x-auto rounded-full bg-white p-1 sm:gap-1 sm:p-1.5"
     >
       {links.map((l) => (
         <a
           key={l.id}
           href={`#${l.id}`}
-          className="relative rounded-full px-3 py-1.5 font-display text-sm font-semibold whitespace-nowrap md:px-4"
+          className="relative rounded-full px-2 py-1.5 font-display text-xs font-semibold whitespace-nowrap min-[360px]:px-3 min-[360px]:text-sm md:px-4"
         >
           {active === l.id && (
             <motion.span
